@@ -1,0 +1,8 @@
+{
+  "name": "NHL 27",
+  "description": "Fast-paced NHL 27 arcade hockey with 5v5, 3v3, Playoff Cup, Skills Shootout, and playable Be A Goalie mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
